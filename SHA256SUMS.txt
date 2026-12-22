@@ -1,0 +1,2 @@
+a405897987b7a92b608b5a7995f3aad47158f9d9e83045f8dcc22077a4e64a80  boot_a_stock.img
+b0c7683f556d393d3223e90e1a6b9d081a77f57f1c17c36e9aaaff3d7e4ab8c2  magisk_patched_boot_a_resigned.img
